@@ -10,7 +10,7 @@ Mobile-first shared worlds for friends and partners. Chat, play, care for a pet,
 - No account, network chat, real multiplayer or persistence yet. All demo data resets on restart.
 
 ## Run
-Install Flutter (stable, Dart >=3.6), then from the repository root:
+Install Flutter 3.50.2 (CI version, Dart >=3.14), then from the repository root:
 
 ```sh
 flutter create --platforms=android,ios,web --org com.itstexa --project-name ozayga .

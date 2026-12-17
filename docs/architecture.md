@@ -1,7 +1,7 @@
 # Architecture notes
 
 ## Current implementation
-Flutter / Dart, no runtime packages beyond Flutter. SharedWorld is an in-memory local domain model; UI reads it and calls domain methods. TicTacToe validates turns locally. There is no backend or secure data store in v0.1; the sender switch is a demo control, not an identity or authentication system.
+Flutter / Dart, using the official standalone material_ui package. SharedWorld is an in-memory local domain model; UI reads it and calls domain methods. TicTacToe validates turns locally. There is no backend or secure data store in v0.1; the sender switch is a demo control, not an identity or authentication system.
 
 ## Proposed production boundary (not implemented)
 Flutter -> authenticated API / realtime transport -> authoritative social/game services -> PostgreSQL. Evaluate Nakama for auth, private chat and matches. Use private S3-compatible media storage, FCM/APNs for notifications. Keep clients replaceable; do not make UI state the authority for pair membership, XP, rewards or game turns.

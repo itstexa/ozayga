@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'domain/shared_world.dart';
 
 void main() => runApp(const OzaygaApp());
